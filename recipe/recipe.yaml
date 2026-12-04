@@ -1,5 +1,5 @@
 context:
-  version: "0.60.0"
+  version: "0.70.1"
 
 package:
   name: pyfixest
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyfixest/pyfixest-${{ version }}.tar.gz
-  sha256: ec4f4759b5b53c19aaf6ea81ddc745d57c7c8c5577f8d859a2fc9ca2c73e3aa7
+  sha256: 6d1c704e700310575a22f7abbbc64ddf9cdab7b209d95c8cec14633fc22d9b27
 
 build:
   number: 0
